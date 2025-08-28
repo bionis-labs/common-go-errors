@@ -1,3 +1,3 @@
-module github.com/LemontechSA/common-go-errors
+module github.com/bionis-labs/common-go-errors
 
 go 1.20
